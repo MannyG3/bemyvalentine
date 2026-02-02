@@ -1,0 +1,270 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
+    <meta name="theme-color" content="#14001f" />
+    <meta name="color-scheme" content="dark" />
+    <title>valentine proposal</title>
+
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Inter+Tight:wght@400;600;800&family=Syne:wght@600;700;800&display=swap"
+      rel="stylesheet"
+    />
+
+    <link rel="stylesheet" href="./styles.css" />
+  </head>
+
+  <body>
+    <div class="bg" aria-hidden="true"></div>
+    <div class="noise" aria-hidden="true"></div>
+    <div class="glow" aria-hidden="true"></div>
+
+    <main class="app">
+      <header class="topbar">
+        <a class="topbar__link" href="#vibe">skip to the vibe</a>
+      </header>
+
+      <section class="hero bento section" data-animate>
+        <div class="hero__left card card--chunky">
+          <div class="status">
+            <span class="status__pill">status: pending... ⏳</span>
+          </div>
+
+          <h1 class="h1">
+            would you be my
+            <span class="neon">valentine</span>
+          </h1>
+
+          <p class="sub">
+            i have a plan. it’s giving main character. just say yes no cap
+          </p>
+
+          <div class="actions">
+            <div class="button-layer" id="buttonLayer">
+              <button class="btn btn--yes" id="yesBtn" type="button">
+                yes
+              </button>
+
+              <button class="btn btn--no" id="noBtn" type="button">
+                no
+              </button>
+            </div>
+          </div>
+
+          <p class="hint" id="hintText">
+            tip: the no button has commitment issues
+          </p>
+        </div>
+
+        <div class="hero__right card card--chunky card--center" data-animate>
+          <div class="pixel-heart" role="img" aria-label="pixel heart">
+            <svg
+              class="pixel-svg"
+              viewBox="0 0 16 16"
+              width="256"
+              height="256"
+              aria-hidden="true"
+              focusable="false"
+              shape-rendering="crispEdges"
+            >
+              <defs>
+                <linearGradient id="g" x1="0" x2="1" y1="0" y2="1">
+                  <stop offset="0" stop-color="#ff4fd8" />
+                  <stop offset="0.55" stop-color="#ff2fb8" />
+                  <stop offset="1" stop-color="#8a2cff" />
+                </linearGradient>
+              </defs>
+              <g fill="url(#g)">
+                <!-- row 2 -->
+                <rect x="4" y="2" width="1" height="1" />
+                <rect x="5" y="2" width="1" height="1" />
+                <rect x="10" y="2" width="1" height="1" />
+                <rect x="11" y="2" width="1" height="1" />
+                <!-- row 3 -->
+                <rect x="3" y="3" width="1" height="1" />
+                <rect x="4" y="3" width="1" height="1" />
+                <rect x="5" y="3" width="1" height="1" />
+                <rect x="6" y="3" width="1" height="1" />
+                <rect x="9" y="3" width="1" height="1" />
+                <rect x="10" y="3" width="1" height="1" />
+                <rect x="11" y="3" width="1" height="1" />
+                <rect x="12" y="3" width="1" height="1" />
+                <!-- row 4 -->
+                <rect x="2" y="4" width="1" height="1" />
+                <rect x="3" y="4" width="1" height="1" />
+                <rect x="4" y="4" width="1" height="1" />
+                <rect x="5" y="4" width="1" height="1" />
+                <rect x="6" y="4" width="1" height="1" />
+                <rect x="7" y="4" width="1" height="1" />
+                <rect x="8" y="4" width="1" height="1" />
+                <rect x="9" y="4" width="1" height="1" />
+                <rect x="10" y="4" width="1" height="1" />
+                <rect x="11" y="4" width="1" height="1" />
+                <rect x="12" y="4" width="1" height="1" />
+                <rect x="13" y="4" width="1" height="1" />
+                <!-- row 5 -->
+                <rect x="2" y="5" width="1" height="1" />
+                <rect x="3" y="5" width="1" height="1" />
+                <rect x="4" y="5" width="1" height="1" />
+                <rect x="5" y="5" width="1" height="1" />
+                <rect x="6" y="5" width="1" height="1" />
+                <rect x="7" y="5" width="1" height="1" />
+                <rect x="8" y="5" width="1" height="1" />
+                <rect x="9" y="5" width="1" height="1" />
+                <rect x="10" y="5" width="1" height="1" />
+                <rect x="11" y="5" width="1" height="1" />
+                <rect x="12" y="5" width="1" height="1" />
+                <rect x="13" y="5" width="1" height="1" />
+                <!-- row 6 -->
+                <rect x="3" y="6" width="1" height="1" />
+                <rect x="4" y="6" width="1" height="1" />
+                <rect x="5" y="6" width="1" height="1" />
+                <rect x="6" y="6" width="1" height="1" />
+                <rect x="7" y="6" width="1" height="1" />
+                <rect x="8" y="6" width="1" height="1" />
+                <rect x="9" y="6" width="1" height="1" />
+                <rect x="10" y="6" width="1" height="1" />
+                <rect x="11" y="6" width="1" height="1" />
+                <rect x="12" y="6" width="1" height="1" />
+                <!-- row 7 -->
+                <rect x="4" y="7" width="1" height="1" />
+                <rect x="5" y="7" width="1" height="1" />
+                <rect x="6" y="7" width="1" height="1" />
+                <rect x="7" y="7" width="1" height="1" />
+                <rect x="8" y="7" width="1" height="1" />
+                <rect x="9" y="7" width="1" height="1" />
+                <rect x="10" y="7" width="1" height="1" />
+                <rect x="11" y="7" width="1" height="1" />
+                <!-- row 8 -->
+                <rect x="5" y="8" width="1" height="1" />
+                <rect x="6" y="8" width="1" height="1" />
+                <rect x="7" y="8" width="1" height="1" />
+                <rect x="8" y="8" width="1" height="1" />
+                <rect x="9" y="8" width="1" height="1" />
+                <rect x="10" y="8" width="1" height="1" />
+                <!-- row 9 -->
+                <rect x="6" y="9" width="1" height="1" />
+                <rect x="7" y="9" width="1" height="1" />
+                <rect x="8" y="9" width="1" height="1" />
+                <rect x="9" y="9" width="1" height="1" />
+                <!-- row 10 -->
+                <rect x="7" y="10" width="1" height="1" />
+                <rect x="8" y="10" width="1" height="1" />
+              </g>
+            </svg>
+          </div>
+          <div class="meta">
+            <div class="meta__row">
+              <span class="tag">gen z energy</span>
+              <span class="tag">bento vibes</span>
+              <span class="tag">rizz: high</span>
+            </div>
+            <p class="micro">
+              warning: clicking yes may cause instant slay and heart confetti
+            </p>
+          </div>
+        </div>
+      </section>
+
+      <section class="grid section" id="vibe" data-animate>
+        <div class="section__head">
+          <h2 class="h2">the vibe</h2>
+          <p class="sub">
+            soft neon. comfy chaos. you + me. that’s the whole plot
+          </p>
+        </div>
+
+        <div class="cards">
+          <article class="glass card" data-animate>
+            <h3 class="h3">where</h3>
+            <p class="copy">your fav spot. or mine. we decide in real time</p>
+            <div class="pillrow">
+              <button class="pill" type="button" data-tag="cozy" aria-pressed="false">cozy</button>
+              <button class="pill" type="button" data-tag="lowkey" aria-pressed="false">lowkey</button>
+              <button class="pill" type="button" data-tag="cute" aria-pressed="false">cute</button>
+            </div>
+          </article>
+
+          <article class="glass card" data-animate>
+            <h3 class="h3">when</h3>
+            <p class="copy">
+              friday night. golden hour into late-night snack arc
+            </p>
+            <div class="pillrow">
+              <button class="pill" type="button" data-tag="flexible" aria-pressed="false">flexible</button>
+              <button class="pill" type="button" data-tag="no-stress" aria-pressed="false">no stress</button>
+            </div>
+          </article>
+
+          <article class="glass card" data-animate>
+            <h3 class="h3">fit check</h3>
+            <p class="copy">
+              whatever makes you feel unstoppable. i’ll match the vibe
+            </p>
+            <div class="pillrow">
+              <button class="pill" type="button" data-tag="clean" aria-pressed="false">clean</button>
+              <button class="pill" type="button" data-tag="soft" aria-pressed="false">soft</button>
+              <button class="pill" type="button" data-tag="drippy" aria-pressed="false">drippy</button>
+            </div>
+          </article>
+
+          <article class="glass card" data-animate>
+            <h3 class="h3">the playlist</h3>
+            <p class="copy">
+              neon pop + slow jams + one chaotic banger for balance
+            </p>
+            <div class="pillrow">
+              <button class="pill" type="button" data-tag="taste" aria-pressed="false">taste</button>
+              <button class="pill" type="button" data-tag="vibes" aria-pressed="false">vibes</button>
+            </div>
+          </article>
+
+          <article class="glass card cafe-card" data-animate>
+            <h3 class="h3">suggested cafes</h3>
+            <p class="copy">
+              tap tags above. i’ll match you with a spot. it’s basically destiny
+            </p>
+
+            <div class="selected" id="selectedTags" aria-live="polite">
+              pick a few tags and i’ll cook up recs
+            </div>
+
+            <ul class="list" id="cafeList" aria-label="cafe suggestions"></ul>
+
+            <a class="mapslink" id="mapsLink" href="#" target="_blank" rel="noreferrer">
+              search this vibe near me
+            </a>
+          </article>
+        </div>
+      </section>
+
+      <footer class="footer section" data-animate>
+        <div class="footer__card card card--chunky">
+          <p class="micro footer__text">
+            built with love, gradients, and a little bit of chaos
+            <span class="footer__copy">© 2026 mayur</span>
+          </p>
+        </div>
+      </footer>
+    </main>
+
+    <div class="overlay" id="overlay" aria-hidden="true">
+      <div class="popup" role="dialog" aria-modal="true" aria-label="lfg popup">
+        <div class="popup__badge">lfg!</div>
+        <h2 class="popup__title">let’s freaking go</h2>
+        <p class="popup__copy">
+          ok valentine secured. now we plan the slay
+        </p>
+        <button class="btn btn--ghost" id="closePopupBtn" type="button">
+          ok ok
+        </button>
+      </div>
+      <div class="confetti" id="confetti" aria-hidden="true"></div>
+    </div>
+
+    <script src="./script.js" defer></script>
+  </body>
+</html>
