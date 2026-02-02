@@ -88,9 +88,46 @@ a{color:inherit}
 .topbar{
   display:flex;
   align-items:center;
-  justify-content:flex-end;
+  justify-content:space-between;
   gap:12px;
   padding: 10px 4px 16px;
+}
+
+.topbar__logo{
+  display:inline-flex;
+  align-items:center;
+  gap:10px;
+  color:inherit;
+  text-decoration:none;
+  font-weight:800;
+  font-family: var(--hfont);
+  text-transform:lowercase;
+  letter-spacing:-.02em;
+  padding: 10px 14px;
+  min-height: 44px;
+  border-radius:999px;
+  background: rgba(255,255,255,.06);
+  border:1px solid rgba(255,255,255,.10);
+  backdrop-filter: blur(10px);
+  box-shadow: 0 10px 28px rgba(0,0,0,.25);
+  -webkit-tap-highlight-color: transparent;
+  touch-action: manipulation;
+  transition: opacity 220ms ease, transform 220ms cubic-bezier(.2,.9,.2,1.2);
+}
+.topbar__logo:hover{
+  opacity:.95;
+  transform: translateY(-1px);
+}
+.topbar__logo:focus-visible{
+  outline: 3px solid rgba(39,245,255,.55);
+  outline-offset: 3px;
+}
+.logo__icon{
+  flex-shrink:0;
+  color: rgba(247,242,255,.9);
+}
+.logo__text{
+  color: rgba(247,242,255,.9);
 }
 
 .topbar__link{
